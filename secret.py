@@ -18,7 +18,7 @@ page.fill('input [name = "password"]', PASSWORD)
 
 page.click('button[type="submit"]')
 
-page.wait_for_selector("#secret")
+page.wait_for_selector("#super-secret-text")
 
 secret_message = page.inner_text("#select")
 
